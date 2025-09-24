@@ -1,0 +1,127 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.main-container{
+    width: 100%;
+    background-color: black;
+    color: white;
+}
+
+.cont-1{
+    padding: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.h-1{
+    color: rgb(255, 82, 19);
+    font-size: 40px;
+}
+
+.p-1{
+    margin-top: 5px;
+    font-size: 20px;
+}
+
+.plan-section{
+    padding: 20px;
+}
+
+.sec-1{
+    width: 100%;
+    height: 400px;
+    background-color: #2b353d;
+    border-radius: 20px;
+    padding: 20px;
+    position: relative;
+}
+
+.my-icon{
+    position: absolute;
+    right: 20px;
+    font-size: 30px;
+}
+
+.content{
+    margin-top: 10px;
+}
+
+.head-1{
+    margin-top: 20px;
+}
+
+sup{
+    font-size: 15px;
+}
+
+.para-1{
+    margin-top: 10px;
+}
+
+ul{
+    margin-left: 25px;
+    margin-top: 20px;
+}
+
+.btn-cont{
+    display: flex;
+    justify-content: center;    
+}
+
+button{
+    width: 200px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    position: absolute;
+    bottom: 20px;
+}
+
+.sec{
+    margin-top: 20px;
+}
+
+.i1{
+    color: #ff6e3c;
+}
+
+.btn-1{
+    background-color: #ff6e3c;
+    color: white;
+}
+
+@media (min-width:1024px) {
+    
+    .main-container{
+        width: 100%;
+        height: 100vh;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container{
+        width: 80%;
+    }
+
+    .plan-section{
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .sec-1{
+        width: 30%;   
+    }
+
+    .sec{
+        margin-top: 0px;
+    }
+
+}
